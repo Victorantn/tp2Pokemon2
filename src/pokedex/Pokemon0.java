@@ -16,6 +16,7 @@ public class Pokemon0 {
 		this.nom = n;
 		this.niveau = r.nextInt(1, 11);
 		this.hpbase = 2 * this.niveau;
+		this.hp = this.hpbase;
 		this.atk = (this.niveau / 2) + 1;
 	}
 	

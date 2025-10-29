@@ -3,7 +3,7 @@ package pokedex;
 import java.util.Random;	
 
 
-public class Pokemon0 {
+public abstract class Pokemon {
 	private String nom;
 	private int niveau;
 	private int hpbase;
